@@ -68,6 +68,16 @@ FPGA Intern at FPT Telecom · Computer Engineering, UIT (VNU-HCM)
   </tr>
   <tr>
     <td valign="top">
+      <b><a href="https://github.com/NguyenDinhNhatNguyen/Smart-Podium-System">Smart-Podium-System</a></b><br>
+      Group project for Computer Systems Engineering (CE410): a smart lecture podium. RFID login for lecturers and classroom device control, with a Raspberry Pi running Qt/QML and D-Bus services, an STM32 driving the relays over UART, and an MQTT server with a web dashboard.
+    </td>
+    <td valign="top">
+      <b><a href="https://github.com/NguyenDinhNhatNguyen/Smart-Podium-System">Smart-Podium-System</a></b><br>
+      Đồ án nhóm môn Kỹ thuật hệ thống máy tính (CE410): Bục giảng thông minh. Giảng viên quẹt thẻ RFID để mở khóa và điều khiển thiết bị trong phòng học. Hệ thống gồm Raspberry Pi chạy Qt/QML và các service D-Bus, STM32 điều khiển relay qua UART, cùng server MQTT và web dashboard.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
       <b><a href="https://github.com/NguyenDinhNhatNguyen/Custom-IC-DFF-90nm-CMOS">Custom-IC-DFF-90nm-CMOS</a></b><br>
       Course project for Digital IC Design (CE222): full-custom master-slave D flip-flop on 90 nm CMOS, three latch designs compared, layout, post-layout Fmax 5.65 GHz.
     </td>
