@@ -29,11 +29,11 @@ FPGA Intern at FPT Telecom · Computer Engineering, UIT (VNU-HCM)
   <tr>
     <td valign="top">
       <b><a href="https://github.com/NguyenDinhNhatNguyen/UVM-IP-Verification">UVM-IP-Verification</a></b><br>
-      UVM testbenches for small IP blocks (UART, SPI, FIFO, APB and AXI-Lite peripherals...), each with a reference model and runs with a deliberately injected bug. The UART and SPI testbenches started as assignments for Special Topics in IC System Design 1 (CE434).
+      Index of 6 repositories: UVM testbenches for 30 small IP blocks (UART, SPI, I2C, FIFO, CDC, APB and AXI-Lite peripherals...) and a reusable VIP with APB (master, slave, uvm_reg adapter), UART, SPI and I2C agents. Each block has a spec, a test plan, a reference model, SVA, coverage and runs with a deliberately injected bug. Latest regression: 68 of 68 normal runs pass, 66 of 66 bug runs caught (<a href="https://nguyendinhnhatnguyen.github.io/UVM-IP-Verification/">dashboard</a>). The UART and SPI testbenches started as assignments for Special Topics in IC System Design 1 (CE434).
     </td>
     <td valign="top">
       <b><a href="https://github.com/NguyenDinhNhatNguyen/UVM-IP-Verification">UVM-IP-Verification</a></b><br>
-      Testbench UVM cho các khối IP nhỏ (UART, SPI, FIFO, ngoại vi APB và AXI-Lite...). Mỗi khối có mô hình tham chiếu và có bài chạy với lỗi được cài sẵn để kiểm tra testbench bắt được lỗi. Phần UART và SPI bắt đầu từ bài tập môn Chuyên đề thiết kế hệ vi mạch 1 (CE434).
+      Mục lục của 6 repo: Testbench UVM cho 30 khối IP nhỏ (UART, SPI, I2C, FIFO, CDC, ngoại vi APB và AXI-Lite...) và một bộ VIP dùng lại được, gồm agent APB (master, slave, adapter uvm_reg), UART, SPI và I2C. Mỗi khối có spec, test plan, mô hình tham chiếu, SVA, coverage và có bài chạy với lỗi được cài sẵn để kiểm tra testbench bắt được lỗi. Lần chạy regression gần nhất: 68 trên 68 bài chạy thường đạt, 66 trên 66 lỗi cài sẵn bị bắt (xem <a href="https://nguyendinhnhatnguyen.github.io/UVM-IP-Verification/">dashboard</a>). Phần UART và SPI bắt đầu từ bài tập môn Chuyên đề thiết kế hệ vi mạch 1 (CE434).
     </td>
   </tr>
   <tr>
